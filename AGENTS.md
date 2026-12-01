@@ -460,8 +460,9 @@ TestFlight public link for iPhone and iPad.
 
 Bump `versionCode` (and `versionName`) in `android/app/build.gradle` for
 every APK you hand out, so it installs over the previous one. Copy the
-result to `~/Downloads/ChoirCoach.apk`: choir_web serves that file
-(`CHOIR_APK_PATH`).
+result to `~/.local/share/choir_web/ChoirCoach.apk`: choir_web serves that
+file (`CHOIR_APK_PATH`). Not `~/Downloads`: a disk cleanup deleted it there
+(2026-11-28) and the apps page lost its Android download.
 
 Choir members install a signed APK (no Play Store: the recordings make it
 too big for a base bundle). `mix mob.release --android` builds and signs the
