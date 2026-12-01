@@ -258,7 +258,7 @@ defmodule ChoirCoach.MixTest do
       assert %{on: true, label: "Soprano rehearsal"} = row(mix, :voices)
       assert %{on: false} = row(mix, :band)
       assert [%{file: "song/soprano.mp3"}] = Mix.load_spec(mix, @melody).sources
-      assert length(Mix.lane_gains(mix, false)) == 2
+      assert [_, _] = Mix.lane_gains(mix, false)
 
       # Back on a song with a piano: the piano, a row this mix never had,
       # starts as the song's default, on.
